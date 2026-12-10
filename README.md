@@ -97,3 +97,5 @@ The dataset was assembled from these sources by a data-pull script provided with
 ## Authors
 
 Aaron C. Bridges, Matthew J. Devereux, Ahmad N. Faqih and Raghad Alotaibi.
+
+This is a group project, shared here with the agreement of every author. Each author's LinkedIn profile is linked from their name on the first slide of the project presentation, which is available on [Aaron C. Bridges's portfolio](https://aaroncbridges195.github.io/).
